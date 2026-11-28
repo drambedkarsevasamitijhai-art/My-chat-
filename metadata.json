@@ -1,0 +1,6 @@
+{
+  "name": "VerveChat",
+  "description": "Responsive cross-platform messaging application with friend management, direct and group chats, 24-hour status updates, call previews, and Capacitor Android support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
